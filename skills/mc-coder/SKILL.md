@@ -1,6 +1,6 @@
 ---
-name: coder
-description: Développe le plan validé dans la conversation, étape par étape, en écrivant d'abord les tests issus de la spec, commit selon le mode choisi, puis simplifie le code, audite sa sécurité et lance les contrôles de qualité. À utiliser quand l'utilisateur lance /coder, ou demande de coder, de développer ou d'implémenter le plan.
+name: mc-coder
+description: "Développe le plan validé dans la conversation, étape par étape, en écrivant d'abord les tests issus de la spec, commit selon le mode choisi, puis simplifie le code, audite sa sécurité et lance les contrôles de qualité. À utiliser quand l'utilisateur lance le skill mc-coder, ou demande de coder, de développer ou d'implémenter le plan."
 ---
 
 # Coder le plan
@@ -9,7 +9,7 @@ Le code réalise le plan validé dans la conversation, et rien d'autre.
 
 ## Avant de coder
 
-1. Vérifie qu'un plan validé est dans la conversation. Sinon, arrête-toi et recommande `/planifier`.
+1. Vérifie qu'un plan validé est dans la conversation. Sinon, arrête-toi et recommande le skill `mc-planifier`.
 2. Relis les conventions des technologies touchées et la convention Git, si elles ne sont pas déjà dans la conversation. Leurs chemins sont dans `doc/config.md`.
 3. Retrouve dans la conversation le mode de commit choisi : un par étape du plan, un seul à la fin, ou aucun. Pose la question s'il manque.
 
@@ -28,9 +28,9 @@ Sans spec, écris les tests prévus par le plan avec le code.
 
 Une fois toutes les étapes terminées, applique ces skills dans l'ordre au code écrit dans la session :
 
-1. `simplifier`
-2. `securite`
-3. `qualite`
+1. `mc-simplifier`
+2. `mc-securite`
+3. `mc-qualite`
 
 Commit leurs corrections à part, en mode « un par étape ».
 
@@ -60,7 +60,7 @@ Conclus : « Le développement est terminé. Vérifie le rendu, puis dis-moi ce 
 
 - Ne développe rien hors du plan. Signale une amélioration utile au lieu de la faire.
 - Arrête-toi quand une règle de la spec se révèle fausse, incomplète ou contradictoire, ou quand une étape du plan est irréalisable. Décris l'écart et pose la question.
-- Ne modifie jamais la spec. Recommande `/specs` quand la réponse change une règle.
+- Ne modifie jamais la spec. Recommande le skill `mc-specs` quand la réponse change une règle.
 - Ne modifie jamais un test issu de la spec pour le faire passer.
 - Ne commit jamais une étape dont les tests échouent.
-- Ne pousse rien. C'est le rôle de `/pr`.
+- Ne pousse rien. C'est le rôle du skill `mc-pr`.

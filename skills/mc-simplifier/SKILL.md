@@ -1,6 +1,6 @@
 ---
-name: simplifier
-description: Simplifie le code récemment écrit sans changer son comportement : code mort, doublons, imbrication et abstractions inutiles. À utiliser quand l'utilisateur lance /simplifier, demande de simplifier, de nettoyer ou d'alléger du code, ou à la fin d'un développement avant les contrôles de qualité.
+name: mc-simplifier
+description: "Simplifie le code récemment écrit sans changer son comportement : code mort, doublons, imbrication et abstractions inutiles. À utiliser quand l'utilisateur lance le skill mc-simplifier, demande de simplifier, de nettoyer ou d'alléger du code, ou à la fin d'un développement avant les contrôles de qualité."
 ---
 
 # Simplifier le code
@@ -39,4 +39,4 @@ Dis clairement quand tu ne trouves rien.
 - Préfère le code lisible au code court. N'écris rien d'astucieux.
 - Garde une abstraction qui aide à lire le code.
 - Garde une vérification de sécurité. Ce n'est pas du code défensif.
-- Ne formate pas le code. C'est le rôle du skill `qualite`.
+- Ne formate pas le code. C'est le rôle du skill `mc-qualite`.

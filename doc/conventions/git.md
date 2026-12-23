@@ -6,8 +6,9 @@
 
 ## Branche
 
-- Crée une branche depuis `main`, la branche principale, et ouvre sa pull request vers `main`.
-- Ne pousse jamais directement sur `main`.
+- La branche principale est `<à compléter>`.
+- Crée une branche depuis la branche principale, et ouvre sa pull request vers elle.
+- Ne pousse jamais directement sur la branche principale.
 - Nomme une branche `<type>/<description>`, en kebab-case et sans accent : `feat/invitation-utilisateur`.
 - Ne réécris jamais l'historique d'une branche déjà poussée.
 
@@ -25,4 +26,4 @@
 - Décris dans une pull request ce qui change, puis pourquoi, puis ce qui reste à vérifier à la main. Reste bref.
 - Écris dans la description chaque décision prise pendant la session qui explique un choix du code.
 - Cite les règles de spec touchées par leur référence : `utilisateur-gestion-R3`.
-- Rattache le ticket en fin de description : `Closes #123`.
+- Rattache le ticket en fin de description : `<à compléter>`.

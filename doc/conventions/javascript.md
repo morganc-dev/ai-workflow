@@ -5,6 +5,10 @@
 - Exporte une fonction ou une classe d'initialisation par module, sans effet de bord à l'import.
 - Importe et initialise les modules depuis `app.js`.
 
+## Tests
+
+- Écris les tests avec `<à compléter>`.
+
 ## Qualité
 
 - Formate le code avec `<à compléter>` : `<à compléter>`.

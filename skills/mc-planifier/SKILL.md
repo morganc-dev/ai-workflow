@@ -1,6 +1,6 @@
 ---
-name: planifier
-description: Produit un plan d'implémentation à partir du besoin ou de la spec, après une collecte de contexte, sans écrire de code. À utiliser quand l'utilisateur lance /planifier, ou demande de planifier ou de préparer une fonctionnalité ou une modification avant de la coder.
+name: mc-planifier
+description: "Produit un plan d'implémentation à partir du besoin ou de la spec, après une collecte de contexte, sans écrire de code. À utiliser quand l'utilisateur lance le skill mc-planifier, ou demande de planifier ou de préparer une fonctionnalité ou une modification avant de la coder."
 ---
 
 # Planifier une implémentation
@@ -25,7 +25,7 @@ Le plan dit quoi construire et dans quel ordre. Il reste dans la conversation et
 7. **Questions** : ce qui reste ambigu.
 8. **Commentaire du ticket** : les décisions prises, résumées pour le demandeur, sans détail technique. Seulement quand la demande vient d'un ticket.
 
-Conclus : « Le plan est prêt. Dis-moi ce que tu veux ajuster, sinon lance `/coder`. »
+Conclus : « Le plan est prêt. Dis-moi ce que tu veux ajuster, sinon lance le skill `mc-coder`. »
 
 ## Règles
 
@@ -35,4 +35,4 @@ Conclus : « Le plan est prêt. Dis-moi ce que tu veux ajuster, sinon lance `/co
 - Fais apparaître chaque règle touchée dans au moins une étape et un test.
 - Sans spec, planifie à partir de la conversation.
 - Poste le commentaire du ticket seulement sur le feu vert de l'utilisateur. Propose-le à nouveau quand le plan change.
-- Signale une demande qui change une règle déjà écrite dans une spec. Recommande alors `/specs`.
+- Signale une demande qui change une règle déjà écrite dans une spec. Recommande alors le skill `mc-specs`.

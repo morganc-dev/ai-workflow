@@ -1,0 +1,75 @@
+# ai-workflow
+
+> Workflow de développement agentique : un `AGENTS.md`, sept skills, un sous-agent `mc-reviewer` et des conventions par technologie.
+
+- Version : 0.1.0
+- Dépôt : https://github.com/morganc-dev/ai-workflow
+
+## Installer dans un projet
+
+Fais seulement ces étapes. Ne code rien et ne lance aucun skill.
+
+Pose chaque question avec ton outil de questions à choix, quand tu en as un.
+
+### 1. Préparer
+
+1. Clone le dépôt dans un dossier temporaire, hors du projet.
+2. Lis le projet pour connaître ses technologies et ses outils : `composer.json`, `package.json`, les fichiers de configuration à la racine et le dépôt distant de git.
+3. Relève les agents déjà configurés dans le projet, d'après la colonne « Indice » du tableau de l'étape 2.
+
+### 2. Choisir les agents
+
+Demande à l'utilisateur pour quels agents le projet doit fonctionner. Plusieurs réponses sont possibles. Propose en premier choix les agents relevés à l'étape 1.
+
+| Agent | Indice dans le projet | Skills | Sous-agent |
+|---|---|---|---|
+| Claude Code | `.claude`, `CLAUDE.md` | `.claude/skills` | `.claude/agents/mc-reviewer.md` |
+| Codex | `.codex` | `.agents/skills` | `.codex/agents/mc-reviewer.toml` |
+| Cursor | `.cursor` | `.cursor/skills` | `.cursor/agents/mc-reviewer.md` |
+| GitHub Copilot | `.vscode`, `.github/copilot-instructions.md` | `.github/skills` | `.github/agents/mc-reviewer.agent.md` |
+| OpenCode | `opencode.json`, `opencode.jsonc` | `.agents/skills` | `.opencode/agents/mc-reviewer.md` |
+| Gemini CLI | `.gemini` | `.agents/skills` | `.gemini/agents/mc-reviewer.md` |
+| Junie | `.idea`, `.junie` | `.junie/skills` | inconnu |
+
+Pour un agent absent du tableau, ou une case « inconnu », demande le dossier à l'utilisateur.
+
+### 3. Choisir les conventions
+
+1. Demande à l'utilisateur les conventions à installer. Propose en premier choix celles que le projet atteste.
+2. Installe toujours `general`, `test` et `git`.
+3. Fais choisir entre `tailwind` et `tailwind-bem`. Elles s'excluent.
+
+### 4. Copier
+
+1. Liste les fichiers de destination qui existent déjà. Arrête-toi et présente cette liste. N'écrase un fichier que sur l'accord de l'utilisateur.
+2. Écris le contenu de `AGENTS.md` dans le `AGENTS.md` du projet, entre les balises `<ai-workflow>` et `</ai-workflow>`. Conserve tout ce qui est hors de ces balises, dont le bloc d'un autre outil comme `<laravel-boost-guidelines>`.
+3. Pour Claude Code, ajoute les lignes de `CLAUDE.md` au `CLAUDE.md` du projet, quand elles n'y sont pas.
+4. Copie `skills/*` vers le dossier de skills de chaque agent choisi. Copie une seule fois vers un dossier partagé par plusieurs agents.
+5. Écris le sous-agent `mc-reviewer` pour chaque agent choisi, au chemin du tableau. `agents/mc-reviewer.md` est au format de Claude Code. Pour un autre agent, garde le corps du fichier tel quel et réécris l'en-tête dans son format, d'après sa documentation.
+6. Copie les conventions choisies vers `doc/conventions/`.
+7. Écris `doc/config.md` sur le modèle de celui du dépôt, avec les seules conventions installées, la ligne « Agents » et la ligne « Version du workflow ».
+8. Crée les fichiers du projet qui manquent : `doc/specs/`, puis `PRODUCT.md`, `BRAND.md`, `doc/glossaire.md` et `doc/infrastructure.md`, copiés du dépôt.
+
+### 5. Combler les manques
+
+1. Relève chaque manque des fichiers installés : un `<à compléter>`, une section vide ou une puce vide.
+2. Cherche la valeur de chaque manque dans le projet. Un outil installé, sa configuration, un script de `composer.json` ou de `package.json`, le `README` ou le thème CSS attestent une valeur.
+3. Présente chaque manque à l'utilisateur, par groupes de quatre questions au plus. Propose en premier choix la valeur trouvée, avec le fichier qui l'atteste. Propose toujours de retirer la ligne.
+4. Écris les réponses dans les fichiers.
+
+Ne propose jamais une valeur que le projet n'atteste pas. Pose alors une question ouverte, ou laisse le `<à compléter>`.
+
+### 6. Rapporter
+
+1. Rapporte chaque fichier : copié, conservé ou en conflit.
+2. Signale chaque agent choisi qui n'a pas reçu le sous-agent `mc-reviewer`.
+3. Liste chaque manque comblé avec sa valeur, et chaque manque restant.
+4. Arrête-toi là.
+
+## Mettre à jour un projet
+
+1. Lis dans `doc/config.md` les agents et la version installés. Compare cette version avec celle de ce fichier.
+2. Remplace le bloc `<ai-workflow>` de `AGENTS.md`, les skills et le reviewer, pour chaque agent déclaré. Ne touche à rien hors du bloc.
+3. Ne modifie jamais `PRODUCT.md`, `BRAND.md`, `doc/config.md`, `doc/infrastructure.md`, `doc/glossaire.md` ni `doc/specs/`, sauf la ligne de version.
+4. Montre le diff de chaque convention à l'utilisateur, et remplace-la sur son accord. Conserve les valeurs que le projet y a écrites.
+5. Comble les nouveaux manques comme à l'installation.

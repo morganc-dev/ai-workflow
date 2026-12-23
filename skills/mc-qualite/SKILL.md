@@ -1,6 +1,6 @@
 ---
-name: qualite
-description: Lance les contrôles de qualité de chaque technologie touchée, tels que les conventions du projet les déclarent : formatage, analyse statique, types et couverture de tests. À utiliser quand l'utilisateur lance /qualite, demande de lancer le linter, l'analyse statique ou la couverture, ou à la fin d'un développement une fois le code simplifié et audité.
+name: mc-qualite
+description: "Lance les contrôles de qualité de chaque technologie touchée, tels que les conventions du projet les déclarent : formatage, analyse statique, types et couverture de tests. À utiliser quand l'utilisateur lance le skill mc-qualite, demande de lancer le linter, l'analyse statique ou la couverture, ou à la fin d'un développement une fois le code simplifié et audité."
 ---
 
 # Contrôler la qualité

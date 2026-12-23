@@ -9,6 +9,10 @@
 - Fie-toi à l'inférence plutôt que de créer une interface par objet.
 - Ne relâche jamais les options du compilateur.
 
+## Tests
+
+- Écris les tests avec `<à compléter>`.
+
 ## Qualité
 
 - Formate le code avec `<à compléter>` : `<à compléter>`.

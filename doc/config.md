@@ -2,6 +2,8 @@
 
 Les chemins partent de la racine du projet.
 
+- Produit : `PRODUCT.md`
+- Marque : `BRAND.md`
 - Specs : `doc/specs`
 - Glossaire : `doc/glossaire.md`
 - Infrastructure : `doc/infrastructure.md`
@@ -16,3 +18,5 @@ Les chemins partent de la racine du projet.
 - Conventions mobile : `doc/conventions/mobile.md`
 - Conventions de test : `doc/conventions/test.md`
 - Conventions Git : `doc/conventions/git.md`
+- Agents : `<à compléter>`
+- Version du workflow : `<à compléter>`

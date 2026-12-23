@@ -1,6 +1,6 @@
 ---
-name: securite
-description: Audite le code récemment écrit pour y trouver des failles de sécurité : autorisation, entrées, injection, exposition de données et secrets. À utiliser quand l'utilisateur lance /securite, demande un audit ou une vérification de sécurité, ou à la fin d'un développement avant les contrôles de qualité.
+name: mc-securite
+description: "Audite le code récemment écrit pour y trouver des failles de sécurité : autorisation, entrées, injection, exposition de données et secrets. À utiliser quand l'utilisateur lance le skill mc-securite, demande un audit ou une vérification de sécurité, ou à la fin d'un développement avant les contrôles de qualité."
 ---
 
 # Auditer la sécurité

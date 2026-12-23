@@ -13,6 +13,10 @@
 - Place la logique métier et les appels API dans un service ou un composable, jamais dans un template ni un router guard.
 - Extrais un composable pour une logique réutilisée par plusieurs composants.
 
+## Tests
+
+- Écris les tests des composants et des composables avec `<à compléter>`.
+
 ## Qualité
 
 - Vérifie les types des composants : `<à compléter>`.

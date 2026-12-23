@@ -1,6 +1,6 @@
 ---
-name: specs
-description: Définit ou met à jour la spec d'une fonctionnalité avant toute planification, sous forme de règles métier numérotées et de tableaux d'exemples concrets. À utiliser quand l'utilisateur lance /specs, veut cadrer, spécifier ou clarifier un besoin, ou décrit une demande qui crée ou modifie une règle métier avant /planifier.
+name: mc-specs
+description: "Définit ou met à jour la spec d'une fonctionnalité avant toute planification, sous forme de règles métier numérotées et de tableaux d'exemples concrets. À utiliser quand l'utilisateur lance le skill mc-specs, veut cadrer, spécifier ou clarifier un besoin, ou décrit une demande qui crée ou modifie une règle métier avant le skill mc-planifier."
 ---
 
 # Spécifier une fonctionnalité
@@ -17,7 +17,7 @@ La spec est modifiée sur la branche de la demande et livrée dans la même pull
 4. Interroge l'utilisateur. Cherche d'abord les règles, puis les cas de chaque règle : le cas nominal, les limites et les refus. Demande aussi ce que l'agent ne doit pas traiter. Reviens à l'étape 2 quand l'entretien révèle une autre fonctionnalité.
 5. Présente la modification dans la conversation : les règles ajoutées, modifiées et supprimées, puis les entrées nouvelles du glossaire. Termine par une seule demande de feu vert, qui vaut pour la spec et le glossaire.
 6. Écris les fichiers après ce feu vert.
-7. Conclus par la liste des points restés sans réponse, puis par : « La spec est à jour. Lance `/planifier` quand tu es prêt. »
+7. Conclus par la liste des points restés sans réponse, puis par : « La spec est à jour. Lance le skill `mc-planifier` quand tu es prêt. »
 
 ## Découpage
 

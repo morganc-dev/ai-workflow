@@ -28,6 +28,10 @@
 - N'écris ni règle de validation ni logique métier dans un objet Data.
 - Range les objets Data par domaine métier : `app/Data/Reservation/ReservationData.php`.
 
+## Tests
+
+- Écris les tests avec Pest, sans bloc `describe`.
+
 ## Qualité
 
 - Analyse le code avec PHPStan, au niveau `<à compléter>` : `vendor/bin/phpstan analyse`.
