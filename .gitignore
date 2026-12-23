@@ -1,0 +1,9 @@
+# Fichiers locaux des agents
+.claude/settings.local.json
+.claude/worktrees/
+
+# Système et éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
