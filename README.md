@@ -27,7 +27,7 @@ L'agent te pose alors trois séries de questions :
 2. Il demande les conventions à installer, d'après les technologies du projet.
 3. Il propose une valeur pour chaque `<à compléter>`, d'après ce qu'il lit dans le projet.
 
-Il n'écrase aucun fichier existant sans ton accord. Il termine par la liste des fichiers copiés et des manques restants.
+Il aligne aussi les contrôles de qualité des conventions sur l'intégration continue du projet, quand elle existe. Il n'écrase aucun fichier existant sans ton accord. Il termine par la liste des fichiers copiés et des manques restants.
 
 ## Mise à jour
 
@@ -35,4 +35,4 @@ Demande à ton agent :
 
 > Mets à jour le workflow en lisant https://raw.githubusercontent.com/morganc-dev/ai-workflow/main/llms.txt
 
-L'agent remplace les fichiers communs : le bloc du workflow dans `AGENTS.md`, les skills et le reviewer. Il ne touche pas aux fichiers du projet. Il te montre le diff de chaque convention avant de la remplacer.
+L'agent remplace les fichiers communs : le bloc du workflow dans `AGENTS.md`, les skills et le reviewer. Il ne touche pas aux fichiers du projet. Il te montre le diff de chaque convention avant de la remplacer. Il refait la comparaison avec l'intégration continue et te présente chaque écart.

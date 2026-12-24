@@ -14,7 +14,7 @@ Pose chaque question avec ton outil de questions à choix, quand tu en as un.
 ### 1. Préparer
 
 1. Clone le dépôt dans un dossier temporaire, hors du projet.
-2. Lis le projet pour connaître ses technologies et ses outils : `composer.json`, `package.json`, les fichiers de configuration à la racine et le dépôt distant de git.
+2. Lis le projet pour connaître ses technologies et ses outils : `composer.json`, `package.json`, les fichiers de configuration à la racine, les fichiers d'intégration continue et le dépôt distant de git.
 3. Relève les agents déjà configurés dans le projet, d'après la colonne « Indice » du tableau de l'étape 2.
 
 ### 2. Choisir les agents
@@ -50,21 +50,33 @@ Pour un agent absent du tableau, ou une case « inconnu », demande le dossier �
 7. Écris `doc/config.md` sur le modèle de celui du dépôt, avec les seules conventions installées, la ligne « Agents » et la ligne « Version du workflow ».
 8. Crée les fichiers du projet qui manquent : `doc/specs/`, puis `PRODUCT.md`, `BRAND.md`, `doc/glossaire.md` et `doc/infrastructure.md`, copiés du dépôt.
 
-### 5. Combler les manques
+### 5. Aligner la qualité sur l'intégration continue
+
+Passe cette étape quand le projet n'a pas d'intégration continue.
+
+1. Relève chaque contrôle que l'intégration continue lance sur le code : formatage, analyse statique, types, couverture et audit des dépendances.
+2. Écarte un contrôle qui ne tourne pas en local : la construction d'une image, un déploiement ou une tâche qui exige un secret.
+3. Compare chaque contrôle retenu avec la section « Qualité » des conventions installées.
+4. Écris la commande et le seuil de l'intégration continue à la place d'un `<à compléter>` ou d'une valeur qui les contredit. L'intégration continue gagne, sans question à l'utilisateur.
+5. Ajoute une ligne à la section « Qualité » de la convention concernée pour un contrôle qu'aucune ligne ne porte.
+6. Signale un contrôle dont la technologie n'a pas de convention installée.
+
+### 6. Combler les manques
 
 1. Relève chaque manque des fichiers installés : un `<à compléter>`, une section vide ou une puce vide.
-2. Cherche la valeur de chaque manque dans le projet. Un outil installé, sa configuration, un script de `composer.json` ou de `package.json`, le `README` ou le thème CSS attestent une valeur.
+2. Cherche la valeur de chaque manque dans le projet. Un outil installé, sa configuration, un script de `composer.json` ou de `package.json`, l'intégration continue, le `README` ou le thème CSS attestent une valeur.
 3. Présente chaque manque à l'utilisateur, par groupes de quatre questions au plus. Propose en premier choix la valeur trouvée, avec le fichier qui l'atteste. Propose toujours de retirer la ligne.
 4. Écris les réponses dans les fichiers.
 
 Ne propose jamais une valeur que le projet n'atteste pas. Pose alors une question ouverte, ou laisse le `<à compléter>`.
 
-### 6. Rapporter
+### 7. Rapporter
 
 1. Rapporte chaque fichier : copié, conservé ou en conflit.
 2. Signale chaque agent choisi qui n'a pas reçu le sous-agent `mc-reviewer`.
 3. Liste chaque manque comblé avec sa valeur, et chaque manque restant.
-4. Arrête-toi là.
+4. Liste chaque ligne de qualité écrite d'après l'intégration continue, avec la valeur qu'elle remplace, et chaque contrôle écarté.
+5. Arrête-toi là.
 
 ## Mettre à jour un projet
 
@@ -72,4 +84,5 @@ Ne propose jamais une valeur que le projet n'atteste pas. Pose alors une questio
 2. Remplace le bloc `<ai-workflow>` de `AGENTS.md`, les skills et le reviewer, pour chaque agent déclaré. Ne touche à rien hors du bloc.
 3. Ne modifie jamais `PRODUCT.md`, `BRAND.md`, `doc/config.md`, `doc/infrastructure.md`, `doc/glossaire.md` ni `doc/specs/`, sauf la ligne de version.
 4. Montre le diff de chaque convention à l'utilisateur, et remplace-la sur son accord. Conserve les valeurs que le projet y a écrites.
-5. Comble les nouveaux manques comme à l'installation.
+5. Refais la comparaison de l'étape 5 de l'installation avec l'intégration continue. Présente chaque écart à l'utilisateur, et ne modifie une convention que sur son accord.
+6. Comble les nouveaux manques comme à l'installation.
