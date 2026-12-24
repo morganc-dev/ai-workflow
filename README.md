@@ -1,6 +1,6 @@
 # ai-workflow
 
-Ce dépôt contient un workflow de développement agentique, à installer dans un projet. Il fonctionne avec plusieurs agents : Claude Code, Codex, Cursor, GitHub Copilot, OpenCode et Junie.
+Ce dépôt contient un workflow de développement agentique, à installer dans un projet. Il fonctionne avec plusieurs agents : Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Gemini CLI et Junie.
 
 Le workflow suit six étapes : comprendre, spécifier, planifier, coder, relire et publier. L'agent ne passe jamais à l'étape suivante sans feu vert.
 

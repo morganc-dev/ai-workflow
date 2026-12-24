@@ -10,10 +10,10 @@ La pull request publie le travail auprès de l'équipe. Le skill suit la convent
 ## Avant de publier
 
 1. Lis la convention Git. Son chemin est dans `doc/config.md`. Elle déclare la branche principale des pull requests.
-2. Lis l'hébergeur du dépôt et son outil dans `doc/infrastructure.md`.
+2. Lis l'hébergeur du dépôt et son outil dans le fichier d'infrastructure. Son chemin est aussi dans `doc/config.md`.
 3. Arrête-toi quand la branche en cours est la branche principale.
 4. Lance la suite de tests. Arrête-toi quand elle échoue.
-5. Signale un constat bloquant de la relecture resté ouvert, et attends ma décision.
+5. Signale un constat bloquant de la relecture resté ouvert, et attends la décision de l'utilisateur.
 
 ## Déroulé
 

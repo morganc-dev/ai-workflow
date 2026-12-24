@@ -11,7 +11,7 @@ Le plan dit quoi construire et dans quel ordre. Il reste dans la conversation et
 
 1. Relis la spec de chaque fonctionnalité touchée et le glossaire, s'ils ne sont pas déjà dans la conversation. Leurs chemins sont dans `doc/config.md`.
 2. Lis les conventions des technologies touchées. Leurs chemins sont aussi dans `doc/config.md`.
-3. Relève la version des dépendances touchées et le schéma réel des tables touchées. Utilise les outils déclarés dans `doc/infrastructure.md`.
+3. Relève la version des dépendances touchées et le schéma réel des tables touchées. Utilise les outils déclarés dans le fichier d'infrastructure. Son chemin est dans `doc/config.md`.
 4. Cherche dans le code ce qui se réutilise ou s'adapte proprement.
 
 ## Plan

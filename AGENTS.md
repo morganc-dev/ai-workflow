@@ -42,7 +42,7 @@ Lis la convention d'une technologie avant d'écrire du code qui la concerne.
   2. Les commits : un par étape du plan, un seul à la fin, ou aucun.
   3. La relecture par le sous-agent `mc-reviewer` : oui ou non.
   4. La pull request : lancée par moi, ou ouverte dès que le code est validé.
-- Tu proposes le nom et le point de départ de la nouvelle branche d'après `doc/conventions/git.md`.
+- Tu proposes le nom et le point de départ de la nouvelle branche d'après la convention Git.
 - Tu crées la branche ou le worktree sur ma réponse.
 - Tu conclus : « Le besoin est clair. Lance le skill `mc-specs` pour écrire la spec, ou le skill `mc-planifier` pour passer au plan. »
 - Tu recommandes le skill `mc-specs` quand la demande crée ou modifie une règle métier.

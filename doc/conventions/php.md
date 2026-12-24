@@ -4,7 +4,7 @@
 
 - Nomme en anglais, selon les conventions de Laravel : `getActiveReservations()`, `ReservationFactory`, `StoreOrderRequest`.
 - Nomme une classe par sa responsabilité métier et une méthode par ce qu'elle fait.
-- Préfixe les méthodes privées par `_`.
+- Préfixe les méthodes privées par `_`. C'est une exception voulue à PSR-12.
 
 ## Structure
 
@@ -34,5 +34,6 @@
 
 ## Qualité
 
+- Formate le code avec Pint : `vendor/bin/pint`.
 - Analyse le code avec PHPStan, au niveau `<à compléter>` : `vendor/bin/phpstan analyse`.
 - Maintiens la couverture de code au-dessus de 90 % : `vendor/bin/pest --coverage --min=90`.
