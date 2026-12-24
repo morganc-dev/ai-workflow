@@ -19,3 +19,4 @@
 - Analyse le code avec `<à compléter>` : `<à compléter>`.
 - Vérifie les types : `<à compléter>`.
 - Maintiens la couverture de code au-dessus de `<à compléter>` % : `<à compléter>`.
+- Audite les dépendances : `<à compléter>`.

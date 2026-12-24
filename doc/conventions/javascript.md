@@ -14,3 +14,4 @@
 - Formate le code avec `<à compléter>` : `<à compléter>`.
 - Analyse le code avec `<à compléter>` : `<à compléter>`.
 - Maintiens la couverture de code au-dessus de `<à compléter>` % : `<à compléter>`.
+- Audite les dépendances : `<à compléter>`.

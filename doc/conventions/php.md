@@ -37,3 +37,4 @@
 - Formate le code avec Pint : `vendor/bin/pint`.
 - Analyse le code avec PHPStan, au niveau `<à compléter>` : `vendor/bin/phpstan analyse`.
 - Maintiens la couverture de code au-dessus de 90 % : `vendor/bin/pest --coverage --min=90`.
+- Audite les dépendances : `composer audit`.
