@@ -1,6 +1,6 @@
 ---
 name: mc-specs
-description: "Définit ou met à jour la spec d'une fonctionnalité avant toute planification, sous forme de règles métier numérotées et de tableaux d'exemples concrets. À utiliser quand l'utilisateur lance le skill mc-specs, veut cadrer, spécifier ou clarifier un besoin, ou décrit une demande qui crée ou modifie une règle métier avant le skill mc-planifier."
+description: "Définit ou met à jour la spec d'une fonctionnalité avant toute planification, sous forme de règles métier numérotées et d'un tableau d'exemples concrets. À utiliser quand l'utilisateur lance le skill mc-specs, veut cadrer, spécifier ou clarifier un besoin, ou décrit une demande qui crée ou modifie une règle métier avant le skill mc-planifier."
 ---
 
 # Spécifier une fonctionnalité
@@ -53,13 +53,14 @@ Deux ou trois phrases.
 
 ## Règles
 
-### R1 — <la règle, en une phrase>
+- **R1** — <la règle, en une phrase> _<La raison de la règle, en une phrase, quand elle n'est pas évidente.>_
+- **R2** — <la règle, en une phrase>
 
-<La raison de la règle, en une phrase, quand elle n'est pas évidente.>
+## Comportements
 
-| Contexte | Action | Résultat |
-|---|---|---|
-| <situation de départ> | <ce qui se produit> | <ce qui est observé> |
+| Règle | Contexte | Action | Résultat |
+|---|---|---|---|
+| R1 | <situation de départ> | <ce qui se produit> | <ce qui est observé> |
 
 ## Hors périmètre
 
@@ -83,6 +84,8 @@ Deux ou trois phrases.
 ### Règles
 
 - Une règle tient en une phrase et porte un identifiant, `R1`, `R2`. La numérotation est propre à chaque fichier.
+- Écris une règle par puce, avec son identifiant en gras.
+- Écris la raison d'une règle à sa suite, sur la même ligne et en italique.
 - Cite une règle hors de sa spec par sa référence complète, tirée du chemin : `utilisateur-gestion-R3`. Le plan et le nom des tests l'emploient.
 - Ne renumérote jamais, et ne réutilise jamais l'identifiant d'une règle supprimée. Une ancienne référence désignerait une autre règle.
 - Écris une règle dès que son énoncé est tranché. Un cas indécis n'a pas de ligne dans le tableau, et il figure dans la conclusion.
@@ -90,10 +93,11 @@ Deux ou trois phrases.
 
 ### Exemples
 
-- Écris les exemples d'une règle dans un tableau « Contexte, Action, Résultat », une ligne par cas.
+- Écris les exemples de toutes les règles dans le seul tableau de « Comportements », une ligne par cas.
+- Commence chaque ligne par l'identifiant de sa règle, et range les lignes dans l'ordre des règles.
 - Emploie des valeurs concrètes, surtout aux limites. Écris « 47 heures avant le début », pas « trop tard ».
 - Décris la règle, pas l'interface. Écris « la réservation est annulée », pas « clic sur Annuler ».
-- Limite-toi à trois lignes par règle. Une règle sans cas particulier n'a pas de tableau.
+- Limite-toi à trois lignes par règle. Une règle sans cas particulier n'a pas de ligne.
 
 ### Périmètre
 
