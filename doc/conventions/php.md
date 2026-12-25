@@ -30,7 +30,8 @@
 
 ## Tests
 
-- Écris les tests avec Pest, sans bloc `describe`.
+- Écris les tests avec Pest. Range les tests issus d'une spec dans un bloc `describe` nommé d'après elle : `describe('utilisateur-gestion', …)`.
+- N'écris aucun autre bloc `describe`, et n'en imbrique jamais.
 
 ## Qualité
 

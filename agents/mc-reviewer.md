@@ -24,7 +24,7 @@ Sans spec, appuie-toi sur le besoin transmis dans ta consigne. Demande-le s'il m
 
 ## Contrôles
 
-1. **Spec** : chaque règle touchée par le diff a son code. Chaque ligne d'exemple a son test, nommé par la référence de sa règle.
+1. **Spec** : chaque règle touchée par le diff a son code. Chaque ligne d'exemple a son test, rangé sous sa spec et nommé par l'identifiant de sa règle.
 2. **Sécurité** : applique le skill `mc-securite`, en lecture seule.
 3. **Complexité** : applique le skill `mc-simplifier`, en lecture seule. Retiens seulement ce qui gêne la lecture ou la maintenance.
 4. **Qualité** : applique le skill `mc-qualite`, en lecture seule. Cherche dans le diff un contrôle contourné : exclusion, règle ignorée, test désactivé ou seuil abaissé.

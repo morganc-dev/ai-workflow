@@ -7,5 +7,6 @@
 - Vérifie un résultat métier dans chaque test, pas seulement l'absence d'erreur.
 - Ne vérifie jamais un libellé exact de l'interface.
 - Nomme un test d'après le comportement observé, pas d'après l'implémentation.
-- Commence le nom d'un test issu de la spec par la référence de sa règle : `utilisateur-gestion-R7`.
+- Range les tests issus d'une spec dans un groupe nommé d'après elle : `utilisateur-gestion`.
+- Commence le nom d'un test issu de la spec par l'identifiant de sa règle : `R7`.
 - Valide un changement d'interface dans le navigateur, et signale ce qui n'a pas été testé.

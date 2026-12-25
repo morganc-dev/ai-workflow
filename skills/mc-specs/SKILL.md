@@ -86,7 +86,7 @@ Deux ou trois phrases.
 - Une règle tient en une phrase et porte un identifiant, `R1`, `R2`. La numérotation est propre à chaque fichier.
 - Écris une règle par puce, avec son identifiant en gras.
 - Écris la raison d'une règle à sa suite, sur la même ligne et en italique.
-- Cite une règle hors de sa spec par sa référence complète, tirée du chemin : `utilisateur-gestion-R3`. Le plan et le nom des tests l'emploient.
+- Cite une règle hors de sa spec par sa référence complète, tirée du chemin : `utilisateur-gestion-R3`. Le plan l'emploie. Les tests la portent en deux parts : le groupe nomme la spec, et le test commence par l'identifiant.
 - Ne renumérote jamais, et ne réutilise jamais l'identifiant d'une règle supprimée. Une ancienne référence désignerait une autre règle.
 - Écris une règle dès que son énoncé est tranché. Un cas indécis n'a pas de ligne dans le tableau, et il figure dans la conclusion.
 - N'écris une règle existante qu'après l'avoir lue dans le code. Ne la déduis jamais.
