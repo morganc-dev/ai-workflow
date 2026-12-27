@@ -12,7 +12,7 @@ La spec est modifiée sur la branche de la demande et livrée dans la même pull
 ## Déroulé
 
 1. Lis les chemins des specs et du glossaire dans `doc/config.md`, puis liste les specs existantes. Si un chemin n'est pas déclaré, avertis l'utilisateur et arrête-toi là.
-2. Propose le découpage : le domaine, chaque fonctionnalité touchée par la demande et le chemin de son fichier. Le chemin suit `<chemin>/<domaine>/<fonctionnalité>.md`, en kebab-case. Précise si chaque fichier existe ou reste à créer. Signale une spec existante à scinder. Attends la validation explicite du découpage.
+2. Propose le découpage : le domaine, chaque fonctionnalité touchée par la demande et le chemin de son fichier. Le chemin suit `<chemin>/<domaine>/<fonctionnalité>.md`, en kebab-case. Il suit `<chemin>/<zone>/<domaine>/<fonctionnalité>.md` quand le produit a plusieurs zones. Précise si chaque fichier existe ou reste à créer. Signale une spec existante à scinder. Attends la validation explicite du découpage.
 3. Lis chaque spec retenue et le glossaire.
 4. Interroge l'utilisateur. Cherche d'abord les règles, puis les cas de chaque règle : le cas nominal, les limites et les refus. Demande aussi ce que l'agent ne doit pas traiter. Reviens à l'étape 2 quand l'entretien révèle une autre fonctionnalité.
 5. Présente la modification dans la conversation : les règles ajoutées, modifiées et supprimées, puis les entrées nouvelles du glossaire. Termine par une seule demande de feu vert, qui vaut pour la spec et le glossaire.
@@ -24,6 +24,9 @@ La spec est modifiée sur la branche de la demande et livrée dans la même pull
 - Une fonctionnalité est une capacité métier, pas une opération technique. Un CRUD tient dans une seule spec : `utilisateur/gestion.md`, et non `create.md` et `update.md`.
 - Scinde une spec quand une partie de ses règles forme une capacité que l'utilisateur nommerait à part : `utilisateur/invitation.md`.
 - Écris une règle dans une seule spec. Une règle partagée entre deux fichiers finit par diverger.
+- Range les domaines par zone quand le produit en a plusieurs : `site/contact/message.md` et `admin/contact/gestion.md`. Un produit à une seule zone n'a pas cet étage.
+- Une zone est une surface du produit, comme le site, l'application ou l'administration. Ce n'est jamais une technologie.
+- Range une fonctionnalité qui touche deux zones dans celle de son acteur principal.
 
 ## Glossaire
 
@@ -86,7 +89,7 @@ Deux ou trois phrases.
 - Une règle tient en une phrase et porte un identifiant, `R1`, `R2`. La numérotation est propre à chaque fichier.
 - Écris une règle par puce, avec son identifiant en gras.
 - Écris la raison d'une règle à sa suite, sur la même ligne et en italique.
-- Cite une règle hors de sa spec par sa référence complète, tirée du chemin : `utilisateur-gestion-R3`. Le plan l'emploie. Les tests la portent en deux parts : le groupe nomme la spec, et le test commence par l'identifiant.
+- Cite une règle hors de sa spec par sa référence complète, tirée du chemin : `utilisateur-gestion-R3`, ou `admin-utilisateur-gestion-R3` avec une zone. Le plan l'emploie. Les tests la portent en deux parts : le groupe nomme la spec, et le test commence par l'identifiant.
 - Ne renumérote jamais, et ne réutilise jamais l'identifiant d'une règle supprimée. Une ancienne référence désignerait une autre règle.
 - Écris une règle dès que son énoncé est tranché. Un cas indécis n'a pas de ligne dans le tableau, et il figure dans la conclusion.
 - N'écris une règle existante qu'après l'avoir lue dans le code. Ne la déduis jamais.
